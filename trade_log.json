@@ -1,11 +1,24 @@
 {
   "covered_since": "2026-04-28T19:04:39.822115+00:00",
   "marks": {
-    "ANET": 167.62,
-    "PDD": 83.68,
-    "THC": 263.19,
-    "U": 44.75,
-    "WAFD": 26.73
+    "ANET": 174.73,
+    "BDX": 219.36,
+    "BNY": 149.66,
+    "DE": 654.24,
+    "DIS": 127.24,
+    "GLOB": 51.4,
+    "GOOGL": 274.96,
+    "IGV": 97.53,
+    "MRNA": 228.64,
+    "MU": 646.95,
+    "OKTA": 207.46,
+    "PDD": 88.43,
+    "PLTR": 172.17,
+    "TSLA": 400.0,
+    "TXN": 281.85,
+    "U": 50.3,
+    "V": 429.56,
+    "WAFD": 27.09
   },
   "messages": {
     "1499041211393118430": {
@@ -9863,6 +9876,98 @@
     "1573120971936890981": {
       "content": "szxj posted a trade:\n#exit APP 375",
       "timestamp": "2026-11-19T23:41:06.884000+00:00"
+    },
+    "1574444692739989588": {
+      "content": "szxj posted a trade:\n#long TXN 296.75 day trade",
+      "timestamp": "2026-11-23T15:21:06.517000+00:00"
+    },
+    "1574455871314989250": {
+      "content": "mallowmushroom posted a trade:\n#Short UNH 327.73",
+      "timestamp": "2026-11-23T16:05:31.697000+00:00"
+    },
+    "1574467430787588207": {
+      "content": "mallowmushroom posted a trade:\n#Exit UNH 333.73 for 6.00 loss",
+      "timestamp": "2026-11-23T16:51:27.690000+00:00"
+    },
+    "1574496165318234123": {
+      "content": "szxj posted a trade:\n#exit TXN 289.4 off to bed.. dont think anything much gonna happen",
+      "timestamp": "2026-11-23T18:45:38.536000+00:00"
+    },
+    "1574520519129305121": {
+      "content": "szxj posted a trade:\n#long BDX 215.47 intending for it to be a longer term defensive swing",
+      "timestamp": "2026-11-23T20:22:24.937000+00:00"
+    },
+    "1574810036507775087": {
+      "content": "mallowmushroom posted a trade:\n#Long MRNA 222.99 using the 50 as the stop out",
+      "timestamp": "2026-11-24T15:32:51.259000+00:00"
+    },
+    "1574845116860858471": {
+      "content": "szxj posted a trade:\n#short TXN 264.40 daytrade VWAP stop",
+      "timestamp": "2026-11-24T17:52:15.067000+00:00"
+    },
+    "1574872199163289799": {
+      "content": "szxj posted a trade:\n#add BDX 221.35",
+      "timestamp": "2026-11-24T19:39:51.991000+00:00"
+    },
+    "1575205373273444374": {
+      "content": "jazzyblacksanta posted a trade:\n#Long $CHTR at $146.20 quick day trade",
+      "timestamp": "2026-11-25T17:43:46.889000+00:00"
+    },
+    "1575210006645571658": {
+      "content": "jazzyblacksanta posted a trade:\n#Exit $CHTR at $146.10 for a scratch",
+      "timestamp": "2026-11-25T18:02:11.571000+00:00"
+    },
+    "1575899781866459279": {
+      "content": "szxj posted a trade:\n#exit CRWD  215p sold expiring next friday at $3.25 for $1.03 loss",
+      "timestamp": "2026-11-27T15:43:06.799000+00:00"
+    },
+    "1575966669153636483": {
+      "content": "1ripley posted a trade:\n#Long PLTR $171.50",
+      "timestamp": "2026-11-27T20:08:53.971000+00:00"
+    },
+    "1575966971567276306": {
+      "content": "1ripley posted a trade:\n#Long OKTA $207.50",
+      "timestamp": "2026-11-27T20:10:06.072000+00:00"
+    },
+    "1575967261544415433": {
+      "content": "1ripley posted a trade:\n#Long GLOB $49.50",
+      "timestamp": "2026-11-27T20:11:15.208000+00:00"
+    },
+    "1575967534753255668": {
+      "content": "1ripley posted a trade:\n#Long IGV $96.90",
+      "timestamp": "2026-11-27T20:12:20.346000+00:00"
+    },
+    "1575967904485343357": {
+      "content": "1ripley posted a trade:\n#Long MU $644",
+      "timestamp": "2026-11-27T20:13:48.497000+00:00"
+    },
+    "1575968324855013507": {
+      "content": "1ripley posted a trade:\n#Long TSLA $398",
+      "timestamp": "2026-11-27T20:15:28.721000+00:00"
+    },
+    "1575968759330373825": {
+      "content": "1ripley posted a trade:\n#Long DE $648",
+      "timestamp": "2026-11-27T20:17:12.308000+00:00"
+    },
+    "1575969070266978537": {
+      "content": "1ripley posted a trade:\n#Long BNY $149.50",
+      "timestamp": "2026-11-27T20:18:26.441000+00:00"
+    },
+    "1575969267311054880": {
+      "content": "1ripley posted a trade:\n#Long V $429",
+      "timestamp": "2026-11-27T20:19:13.420000+00:00"
+    },
+    "1575969434340696310": {
+      "content": "1ripley posted a trade:\n#Long DIS $127",
+      "timestamp": "2026-11-27T20:19:53.243000+00:00"
+    },
+    "1575973739575775343": {
+      "content": "1ripley posted a trade:\n#Long NVDA $175.50 (new avg. after I got rear-ended)",
+      "timestamp": "2026-11-27T20:36:59.691000+00:00"
+    },
+    "1575973924293050713": {
+      "content": "1ripley posted a trade:\n#Long GOOGL $302.75 (new avg. after I've been a degenerate hodler)",
+      "timestamp": "2026-11-27T20:37:43.731000+00:00"
     }
   },
   "prices": {}
