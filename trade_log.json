@@ -1,24 +1,21 @@
 {
   "covered_since": "2026-04-28T19:04:39.822115+00:00",
   "marks": {
-    "ANET": 174.73,
-    "BDX": 219.36,
-    "BNY": 149.66,
-    "DE": 654.24,
-    "DIS": 127.24,
-    "GLOB": 51.4,
-    "GOOGL": 274.96,
-    "IGV": 97.53,
-    "MRNA": 228.64,
-    "MU": 646.95,
-    "OKTA": 207.46,
-    "PDD": 88.43,
-    "PLTR": 172.17,
-    "TSLA": 400.0,
-    "TXN": 281.85,
-    "U": 50.3,
-    "V": 429.56,
-    "WAFD": 27.09
+    "AMD": 451.14,
+    "ANET": 196.05,
+    "BDX": 217.58,
+    "BE": 215.51,
+    "BNY": 146.14,
+    "DE": 670.16,
+    "DIS": 130.03,
+    "GOOGL": 285.39,
+    "MRNA": 253.34,
+    "MU": 727.08,
+    "PLTR": 177.92,
+    "RBLX": 59.74,
+    "TSLA": 410.65,
+    "V": 430.97,
+    "WSM": 193.32
   },
   "messages": {
     "1499041211393118430": {
@@ -9968,6 +9965,250 @@
     "1575973924293050713": {
       "content": "1ripley posted a trade:\n#Long GOOGL $302.75 (new avg. after I've been a degenerate hodler)",
       "timestamp": "2026-11-27T20:37:43.731000+00:00"
+    },
+    "1576780432501116950": {
+      "content": "szxj posted a trade:\n#exit TXN $1  gain",
+      "timestamp": "2026-11-30T02:02:30.272000+00:00"
+    },
+    "1576834397578203208": {
+      "content": "1ripley posted a trade:\n#Exit partial 1/5 MU $675.50 for $31.50 profit per share.",
+      "timestamp": "2026-11-30T05:36:56.549000+00:00"
+    },
+    "1576834892262805725": {
+      "content": "1ripley posted a trade:\n#Exit partial 1/5 OKTA $211.50 for profit",
+      "timestamp": "2026-11-30T05:38:54.491000+00:00"
+    },
+    "1576835075528466494": {
+      "content": "1ripley posted a trade:\n#Exit partial 1/5 IGV $98.50 for profit",
+      "timestamp": "2026-11-30T05:39:38.185000+00:00"
+    },
+    "1576835269808619531": {
+      "content": "1ripley posted a trade:\n#Exit partial 1/5 MU $676.50 fir profit",
+      "timestamp": "2026-11-30T05:40:24.505000+00:00"
+    },
+    "1576835458015563878": {
+      "content": "1ripley posted a trade:\n#Exit partial 1/5 TSLA $409.10 for profit",
+      "timestamp": "2026-11-30T05:41:09.377000+00:00"
+    },
+    "1576969206409339002": {
+      "content": "mallowmushroom posted a trade:\n#Exit MRNA 242.99 partial for 20.00 gain",
+      "timestamp": "2026-11-30T14:32:37.479000+00:00"
+    },
+    "1576979972306767935": {
+      "content": "mallowmushroom posted a trade:\n#Short INTU 267.85",
+      "timestamp": "2026-11-30T15:15:24.269000+00:00"
+    },
+    "1576981723441406115": {
+      "content": "mallowmushroom posted a trade:\n#Long P 107.68",
+      "timestamp": "2026-11-30T15:22:21.772000+00:00"
+    },
+    "1576995994694848624": {
+      "content": "1ripley posted a trade:\n#Long U $50.80",
+      "timestamp": "2026-11-30T16:19:04.304000+00:00"
+    },
+    "1577002079220666429": {
+      "content": "1ripley posted a trade:\n#Exit U $51.20\n----------------\nTaking a small win here. I've got plenty of swings and this dt didn't move much.\nStatistically I'm performing better taking profit in my daytrades before lunch hours.",
+      "timestamp": "2026-11-30T16:43:14.968000+00:00"
+    },
+    "1577007131670880338": {
+      "content": "1ripley posted a trade:\n#Exit OKTA $222 partial\n------\nNice profit here approaching resistance, with half of the position left to swing. SL moved up above my avg.",
+      "timestamp": "2026-11-30T17:03:19.566000+00:00"
+    },
+    "1577007696098627657": {
+      "content": "1ripley posted a trade:\n#Exit MU $694 partial for $50 profit per share\n---------\nHalf of the position still left as runner. SL moved up above my avg. Let's gooo!",
+      "timestamp": "2026-11-30T17:05:34.136000+00:00"
+    },
+    "1577023094806155427": {
+      "content": "leebero posted a trade:\n#Long SNDQ 31.14 (short SNDK) for hedge and will swing based on the close",
+      "timestamp": "2026-11-30T18:06:45.474000+00:00"
+    },
+    "1577041463710195778": {
+      "content": "jazzyblacksanta posted a trade:\n#Exit U at $51.09 for a $1.68 loss, stock held up great, much more bearish on the market now. makes sense to take the small loss while SPY tests the 200 SMA",
+      "timestamp": "2026-11-30T19:19:44.962000+00:00"
+    },
+    "1577046524775370773": {
+      "content": "leebero posted a trade:\n#exit SNDQ 30.25 via stop",
+      "timestamp": "2026-11-30T19:39:51.614000+00:00"
+    },
+    "1577066729916342393": {
+      "content": "the_prophet_1 posted a trade:\n#Add Long BE at 189.67. New avg: 196.59",
+      "timestamp": "2026-11-30T21:00:08.895000+00:00"
+    },
+    "1577120510100242515": {
+      "content": "szxj posted a trade:\n#short ADBE 226.80",
+      "timestamp": "2026-12-01T00:33:51.090000+00:00"
+    },
+    "1577120673690689578": {
+      "content": "szxj posted a trade:\n#short WSM 206.29",
+      "timestamp": "2026-12-01T00:34:30.093000+00:00"
+    },
+    "1577142837336735826": {
+      "content": "szxj posted a trade:\n#long V 230 to provide some long exposure in case SPY decides to gap up and continue going, also wide stop at the 50SMA",
+      "timestamp": "2026-12-01T02:02:34.318000+00:00"
+    },
+    "1577325855477338295": {
+      "content": "1ripley posted a trade:\n#Exit OKTA $219\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\nStop loss triggered. Some lots were sold higher and some lower. All in profit.",
+      "timestamp": "2026-12-01T14:09:49.243000+00:00"
+    },
+    "1577340059382714379": {
+      "content": "1ripley posted a trade:\n#Exit GLOB $50\n--------\nStop loss triggered for a small profit. Not messing with this market and protecting my downside more intentionally.",
+      "timestamp": "2026-12-01T15:06:15.718000+00:00"
+    },
+    "1577344034236661849": {
+      "content": "1ripley posted a trade:\n#Exit partial DIS $129\n------\nLeaving half of the position to swing and moving sl up.",
+      "timestamp": "2026-12-01T15:22:03.397000+00:00"
+    },
+    "1577344882593374251": {
+      "content": "mallowmushroom posted a trade:\n#Long AMD 446.62",
+      "timestamp": "2026-12-01T15:25:25.661000+00:00"
+    },
+    "1577344958333980744": {
+      "content": "szxj posted a trade:\n#long META 647",
+      "timestamp": "2026-12-01T15:25:43.719000+00:00"
+    },
+    "1577347510203064403": {
+      "content": "szxj posted a trade:\n#short WDAY 171.4",
+      "timestamp": "2026-12-01T15:35:52.132000+00:00"
+    },
+    "1577349876813930507": {
+      "content": "mallowmushroom posted a trade:\n#Exit INTU 267.85 for a scratch sticking with my longs.",
+      "timestamp": "2026-12-01T15:45:16.376000+00:00"
+    },
+    "1577350844687450219": {
+      "content": "1ripley posted a trade:\n#Exit partial IGV $199.74 for profit.\n--------\nLess than half of this position remaining to swing, moved sl above the 21 EMA",
+      "timestamp": "2026-12-01T15:49:07.135000+00:00"
+    },
+    "1577351338646438012": {
+      "content": "szxj posted a trade:\n#exit META at 648 for $1 gain (delayed because im playing game x.x)",
+      "timestamp": "2026-12-01T15:51:04.904000+00:00"
+    },
+    "1577353652362813442": {
+      "content": "1ripley posted a trade:\n#Exit partial PLTR $180 for $8.50 profit per share.\n----------------------------\nOnly have half of the position left now. Swinging the rest.",
+      "timestamp": "2026-12-01T16:00:16.537000+00:00"
+    },
+    "1577358059146182781": {
+      "content": "szxj posted a trade:\n#exit ADBE short 222.8 for $4 profit",
+      "timestamp": "2026-12-01T16:17:47.196000+00:00"
+    },
+    "1577362642211700767": {
+      "content": "mallowmushroom posted a trade:\n#Exit P 107.68 for a scratch",
+      "timestamp": "2026-12-01T16:35:59.884000+00:00"
+    },
+    "1577362910621999155": {
+      "content": "mallowmushroom posted a trade:\n#Exit AMD 459.98 for 13.36 gain partial exit.",
+      "timestamp": "2026-12-01T16:37:03.878000+00:00"
+    },
+    "1577417929442726009": {
+      "content": "szxj posted a trade:\n#long RBLX 58.24",
+      "timestamp": "2026-12-01T20:15:41.387000+00:00"
+    },
+    "1577425119263989914": {
+      "content": "1ripley posted a trade:\n#Exit partial MU $736 for $92 profit per share\n-------\nAnother one trimmed to half size and will let the rest swing.",
+      "timestamp": "2026-12-01T20:44:15.574000+00:00"
+    },
+    "1577702961390551203": {
+      "content": "szxj posted a trade:\n#add V 431.65",
+      "timestamp": "2026-12-02T15:08:18.299000+00:00"
+    },
+    "1577706028127227985": {
+      "content": "szxj posted a trade:\n#long MRNA 256 swing",
+      "timestamp": "2026-12-02T15:20:29.466000+00:00"
+    },
+    "1577707272451395707": {
+      "content": "szxj posted a trade:\n#exit WDAY scratch overall. not moving down despite SPY going",
+      "timestamp": "2026-12-02T15:25:26.136000+00:00"
+    },
+    "1577729101828067475": {
+      "content": "mallowmushroom posted a trade:\n#Long APP 425.44 swing",
+      "timestamp": "2026-12-02T16:52:10.665000+00:00"
+    },
+    "1577762797805371445": {
+      "content": "mallowmushroom posted a trade:\n#Long PANW via (11) DEC 405/410 CDS for 2.50",
+      "timestamp": "2026-12-02T19:06:04.412000+00:00"
+    },
+    "1578056927626141767": {
+      "content": "mallowmushroom posted a trade:\n#Exit PANW (11) DEC 405/410 CDS for 4.45 for 75% gain",
+      "timestamp": "2026-12-03T14:34:50.426000+00:00"
+    },
+    "1578067523281100915": {
+      "content": "mallowmushroom posted a trade:\n#Exit APP 400.00 for 25.44 loss",
+      "timestamp": "2026-12-03T15:16:56.627000+00:00"
+    },
+    "1578076836594847827": {
+      "content": "the_prophet_1 posted a trade:\n#Add Long BE at 228.98. New Avg: 199.85",
+      "timestamp": "2026-12-03T15:53:57.094000+00:00"
+    },
+    "1578078083540582452": {
+      "content": "the_prophet_1 posted a trade:\n#Long LSCC at 154.90",
+      "timestamp": "2026-12-03T15:58:54.389000+00:00"
+    },
+    "1578079485201358849": {
+      "content": "the_prophet_1 posted a trade:\n#Exit Long LSCC for a scratch",
+      "timestamp": "2026-12-03T16:04:28.571000+00:00"
+    },
+    "1578080852171161601": {
+      "content": "the_prophet_1 posted a trade:\n#Add Long MU at 768.67. New avg: 886.30",
+      "timestamp": "2026-12-03T16:09:54.482000+00:00"
+    },
+    "1578081014956163073": {
+      "content": "the_prophet_1 posted a trade:\n#Add Long MU at 768.67. New avg: 886.30",
+      "timestamp": "2026-12-03T16:10:33.293000+00:00"
+    },
+    "1578103216074137613": {
+      "content": "1ripley posted a trade:\n#Exit IGV $103.20",
+      "timestamp": "2026-12-03T17:38:46.452000+00:00"
+    },
+    "1578150179008413827": {
+      "content": "the_prophet_1 posted a trade:\n#Long LSCC at 143.27. Stop at 142.00",
+      "timestamp": "2026-12-03T20:45:23.288000+00:00"
+    },
+    "1578152726200590509": {
+      "content": "the_prophet_1 posted a trade:\n#exit long LSCC for a scratch. Market looking meh into close",
+      "timestamp": "2026-12-03T20:55:30.586000+00:00"
+    },
+    "1578423077795012692": {
+      "content": "mallowmushroom posted a trade:\n#Short NVDA 138.55",
+      "timestamp": "2026-12-04T14:49:47.429000+00:00"
+    },
+    "1578426321200087041": {
+      "content": "szxj posted a trade:\n#short AAOi 38.58",
+      "timestamp": "2026-12-04T15:02:40.717000+00:00"
+    },
+    "1578428727996452946": {
+      "content": "szxj posted a trade:\n#exit partial AAOI 37.9",
+      "timestamp": "2026-12-04T15:12:14.542000+00:00"
+    },
+    "1578429927298965628": {
+      "content": "szxj posted a trade:\n#exit AAOI at 37.58 $1 gain mark",
+      "timestamp": "2026-12-04T15:17:00.478000+00:00"
+    },
+    "1578437954211283057": {
+      "content": "szxj posted a trade:\n#short AAOI again 38.20 vwap consolidation area earlier in the day",
+      "timestamp": "2026-12-04T15:48:54.243000+00:00"
+    },
+    "1578442760627683490": {
+      "content": "szxj posted a trade:\n#add MRNA 257.7",
+      "timestamp": "2026-12-04T16:08:00.182000+00:00"
+    },
+    "1578461337846157426": {
+      "content": "szxj posted a trade:\n#exit AAOI 40.10 for loss. this is sized smaller at the AVWAPE swing trade than the earlier daytrade so still green for the day.. dang murder V",
+      "timestamp": "2026-12-04T17:21:49.336000+00:00"
+    },
+    "1578461675445690534": {
+      "content": "szxj posted a trade:\n#add RBLX 58.65 breaking the H- on the D1",
+      "timestamp": "2026-12-04T17:23:09.826000+00:00"
+    },
+    "1578508970153349144": {
+      "content": "mallowmushroom posted a trade:\n#Exit NVDA 137.55 for 1.00 gain",
+      "timestamp": "2026-12-04T20:31:05.763000+00:00"
+    },
+    "1578514835191238697": {
+      "content": "the_prophet_1 posted a trade:\n#Short QBTS at 9.49",
+      "timestamp": "2026-12-04T20:54:24.097000+00:00"
+    },
+    "1578515967846391821": {
+      "content": "the_prophet_1 posted a trade:\n#Exit Short QBTS for a scratch. At the bottom of the gap.",
+      "timestamp": "2026-12-04T20:58:54.143000+00:00"
     }
   },
   "prices": {}
