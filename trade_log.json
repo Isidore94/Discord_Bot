@@ -1,14 +1,14 @@
 {
   "covered_since": "2026-04-28T19:04:39.822115+00:00",
   "marks": {
-    "AMD": 420.28,
-    "ANET": 189.56,
-    "BE": 175.94,
-    "BNY": 138.22,
-    "DE": 629.22,
-    "GOOGL": 268.85,
-    "MRNA": 235.11,
-    "MU": 756.75
+    "AMD": 512.84,
+    "ANET": 226.2,
+    "APA": 40.28,
+    "BE": 212.87,
+    "BNY": 140.61,
+    "DE": 622.73,
+    "GOOGL": 282.49,
+    "PLTR": 204.26
   },
   "messages": {
     "1499041211393118430": {
@@ -10382,6 +10382,98 @@
     "1580990653989523598": {
       "content": "szxj posted a trade:\n#add MRNA 245 (XLV bounce off 50SMA, and MRNA bounce off AVWAPE and having RS)",
       "timestamp": "2026-12-11T16:52:25.297000+00:00"
+    },
+    "1582043516509487106": {
+      "content": "1ripley posted a trade:\n#Exit partial AVGO $362 for $12 profit per share. Leaving last 1/4 to swing further.",
+      "timestamp": "2026-12-14T14:36:07.283000+00:00"
+    },
+    "1582052400066465894": {
+      "content": "szxj posted a trade:\n#short BA 151.17 daytrade",
+      "timestamp": "2026-12-14T15:11:25.288000+00:00"
+    },
+    "1582056249069936681": {
+      "content": "mallowmushroom posted a trade:\n#Short GILD 160.62",
+      "timestamp": "2026-12-14T15:26:42.962000+00:00"
+    },
+    "1582057044003922053": {
+      "content": "mallowmushroom posted a trade:\n#Short APA 39.80",
+      "timestamp": "2026-12-14T15:29:52.489000+00:00"
+    },
+    "1582060097646108827": {
+      "content": "szxj posted a trade:\n#exit BA scratch",
+      "timestamp": "2026-12-14T15:42:00.534000+00:00"
+    },
+    "1582061898130661429": {
+      "content": "szxj posted a trade:\n#long CHWY starter swing",
+      "timestamp": "2026-12-14T15:49:09.803000+00:00"
+    },
+    "1582065932707041534": {
+      "content": "mallowmushroom posted a trade:\n#Exit GILD 160.22 for negligible .40c shorted that right on support which I didn't chart initially with a stock that's got a strong D1 that's kind of dicey",
+      "timestamp": "2026-12-14T16:05:11.721000+00:00"
+    },
+    "1582066868187959400": {
+      "content": "szxj posted a trade:\n#exit partial CHWY nice big move at ATR. riding the rest",
+      "timestamp": "2026-12-14T16:08:54.757000+00:00"
+    },
+    "1582415064936349873": {
+      "content": "mallowmushroom posted a trade:\n#Short NVDA 121.87",
+      "timestamp": "2026-12-15T15:12:31.331000+00:00"
+    },
+    "1582415976492830872": {
+      "content": "mallowmushroom posted a trade:\n#Exit NVDA 119.96 not about to look a gift horse in the mouth",
+      "timestamp": "2026-12-15T15:16:08.663000+00:00"
+    },
+    "1582429128936652952": {
+      "content": "mallowmushroom posted a trade:\n#Exit partial APA 38.80 for 1.00 gain, just trimming a bit.",
+      "timestamp": "2026-12-15T16:08:24.450000+00:00"
+    },
+    "1582772557126566059": {
+      "content": "1ripley posted a trade:\n#Exit MU $796 for $152 profit per share (sell order filled while I was out) - full exit.",
+      "timestamp": "2026-12-16T14:53:04.111000+00:00"
+    },
+    "1582834588575862825": {
+      "content": "the_prophet_1 posted a trade:\n#Add Long BE at 180.00. New avg: 197.24\n\nForgot that I had that order in. Posting for tracking purposes",
+      "timestamp": "2026-12-16T18:59:33.561000+00:00"
+    },
+    "1583094998071513269": {
+      "content": "szxj posted a trade:\n#exit MRNA 290",
+      "timestamp": "2026-12-17T12:14:20.023000+00:00"
+    },
+    "1583131859087528010": {
+      "content": "1ripley posted a trade:\n#Exit AVGO $372 for $22 profit per share (my wife won)",
+      "timestamp": "2026-12-17T14:40:48.374000+00:00"
+    },
+    "1583157727817891992": {
+      "content": "szxj posted a trade:\n#long META 703.85",
+      "timestamp": "2026-12-17T16:23:35.960000+00:00"
+    },
+    "1583496727694938204": {
+      "content": "szxj posted a trade:\n#exit META 713 $10 gain",
+      "timestamp": "2026-12-18T14:50:39.829000+00:00"
+    },
+    "1583516126330224796": {
+      "content": "jazzyblacksanta posted a trade:\n#Long $TSLA at $389.61 day trade",
+      "timestamp": "2026-12-18T16:07:44.824000+00:00"
+    },
+    "1583522246306308309": {
+      "content": "ryderlive posted a trade:\n#Exit AMD",
+      "timestamp": "2026-12-18T16:32:03.940000+00:00"
+    },
+    "1583522283505320111": {
+      "content": "ryderlive posted a trade:\n#Exit MRNA",
+      "timestamp": "2026-12-18T16:32:12.809000+00:00"
+    },
+    "1583523112862093383": {
+      "content": "ryderlive posted a trade:\n#Short LEN 1/15/27 65 P 2.9",
+      "timestamp": "2026-12-18T16:35:30.543000+00:00"
+    },
+    "1583538247060168735": {
+      "content": "jazzyblacksanta posted a trade:\n#Exit Long $TSLA day trade at $391.59 for a $1.98 gain",
+      "timestamp": "2026-12-18T17:35:38.817000+00:00"
+    },
+    "1583590847188967518": {
+      "content": "jazzyblacksanta posted a trade:\n#Long $PLTR at $204.26 - overnight swing long",
+      "timestamp": "2026-12-18T21:04:39.665000+00:00"
     }
   },
   "prices": {}
