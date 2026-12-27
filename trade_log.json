@@ -1,14 +1,11 @@
 {
   "covered_since": "2026-04-28T19:04:39.822115+00:00",
   "marks": {
-    "AMD": 512.84,
-    "ANET": 226.2,
-    "APA": 40.28,
-    "BE": 212.87,
-    "BNY": 140.61,
-    "DE": 622.73,
-    "GOOGL": 282.49,
-    "PLTR": 204.26
+    "AMD": 481.1,
+    "BE": 212.42,
+    "BNY": 142.04,
+    "DE": 641.24,
+    "GOOGL": 292.91
   },
   "messages": {
     "1499041211393118430": {
@@ -10474,6 +10471,66 @@
     "1583590847188967518": {
       "content": "jazzyblacksanta posted a trade:\n#Long $PLTR at $204.26 - overnight swing long",
       "timestamp": "2026-12-18T21:04:39.665000+00:00"
+    },
+    "1584579923027165235": {
+      "content": "jazzyblacksanta posted a trade:\n#Exit $PLTR overnight swing at $206.39 for a $2.13 gain",
+      "timestamp": "2026-12-21T14:34:53.721000+00:00"
+    },
+    "1584597958010085378": {
+      "content": "szxj posted a trade:\n#exit CHWY 28 in profit overall",
+      "timestamp": "2026-12-21T15:46:33.596000+00:00"
+    },
+    "1584605126717350093": {
+      "content": "jazzyblacksanta posted a trade:\n#Short $VKTX at $29.32 day trade",
+      "timestamp": "2026-12-21T16:15:02.749000+00:00"
+    },
+    "1584621716758466713": {
+      "content": "jazzyblacksanta posted a trade:\n#Exit $VKTX day trade at $28.77 - 55c gain. that one made my week.",
+      "timestamp": "2026-12-21T17:20:58.123000+00:00"
+    },
+    "1584632415501164615": {
+      "content": "ryderlive posted a trade:\n#Exit LEN 1/2 4.2 nice win here",
+      "timestamp": "2026-12-21T18:03:28.902000+00:00"
+    },
+    "1584670426339217683": {
+      "content": "ryderlive posted a trade:\n#Exit LEN closed the rest at 3.9",
+      "timestamp": "2026-12-21T20:34:31.392000+00:00"
+    },
+    "1584950630550601739": {
+      "content": "mallowmushroom posted a trade:\n#Exit APA 40.80 yday 2.00 loss sorry for late post, traveling see you guys after xmas",
+      "timestamp": "2026-12-22T15:07:57.282000+00:00"
+    },
+    "1584961639344513183": {
+      "content": "leebero posted a trade:\n#long TWST 128.77\n#long TXG 69.3 \nStops at lod",
+      "timestamp": "2026-12-22T15:51:41.983000+00:00"
+    },
+    "1584964728105738281": {
+      "content": "ryderlive posted a trade:\n#Short CRM from a bit earlier CRM 01/15/2027 150.00 P 3.8",
+      "timestamp": "2026-12-22T16:03:58.401000+00:00"
+    },
+    "1584980536684707861": {
+      "content": "leebero posted a trade:\n#exit long TWST 127.67 from stop",
+      "timestamp": "2026-12-22T17:06:47.460000+00:00"
+    },
+    "1584986279253114952": {
+      "content": "szxj posted a trade:\n#short SMH 438.05 starter swing, stop at 50 SMA",
+      "timestamp": "2026-12-22T17:29:36.595000+00:00"
+    },
+    "1585311329890213912": {
+      "content": "leebero posted a trade:\n#long IBX 24.42 (IBM)",
+      "timestamp": "2026-12-23T15:01:14.706000+00:00"
+    },
+    "1585311638658224329": {
+      "content": "leebero posted a trade:\n#exit long TXG 68.84 from yesterday stop",
+      "timestamp": "2026-12-23T15:02:28.322000+00:00"
+    },
+    "1585315910963691533": {
+      "content": "leebero posted a trade:\n#exit long IBX 24.08",
+      "timestamp": "2026-12-23T15:19:26.919000+00:00"
+    },
+    "1585400746596110459": {
+      "content": "szxj posted a trade:\n#exit SMH short 452.5",
+      "timestamp": "2026-12-23T20:56:33.310000+00:00"
     }
   },
   "prices": {}
